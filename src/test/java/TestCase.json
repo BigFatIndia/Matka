@@ -1,0 +1,6 @@
+{
+    "endpoint_url": "https://api.vane-logistics.se/v1/orders",
+    "request_method": "POST",
+    "payload_type": "application/json"
+
+}

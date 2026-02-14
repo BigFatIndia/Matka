@@ -1,0 +1,5 @@
+### GET request to Google
+GET https://www.google.com
+
+###
+GET localhost:8080
